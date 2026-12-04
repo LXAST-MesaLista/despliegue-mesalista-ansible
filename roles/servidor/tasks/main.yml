@@ -28,6 +28,8 @@
     ML_CONFIRMAR_RESET: "{{ 'BORRAR' if mesalista_borrar_base_de_datos | bool else '' }}"
   async: 1800
   poll: 15
+  # Con --check no se ejecuta: Ansible 2.16 no admite «async» y --check en la misma tarea.
+  when: not ansible_check_mode
   register: servidor_instalacion
   changed_when: true
   failed_when: false
@@ -36,6 +38,7 @@
 - name: Salida de install.sh (últimas líneas)
   ansible.builtin.debug:
     msg: "{{ (servidor_instalacion.stdout | default('')).splitlines()[-30:] }}"
+  when: not ansible_check_mode
 
 - name: Parar si install.sh ha fallado
   ansible.builtin.fail:

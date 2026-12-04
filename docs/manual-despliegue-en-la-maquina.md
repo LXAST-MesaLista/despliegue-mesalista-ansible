@@ -205,9 +205,9 @@ ansible-playbook -i inventario-local.yml desplegar.yml --check --ask-vault-pass
 ```
 
 En `--check` no se ejecutan los instaladores: sirve para ver que los secretos
-y los parámetros pasan las comprobaciones iniciales. En una máquina donde
-MesaLista aún no está instalado, termina con «mesalista estado ha encontrado
-cosas que revisar»: es normal, porque todavía no hay nada que comprobar.
+y los parámetros pasan las comprobaciones iniciales. Tiene que terminar con
+`failed=0`. En una máquina donde MesaLista aún no está instalado, el estado sale
+vacío y avisa de que no se llega a la API: es normal.
 
 ---
 

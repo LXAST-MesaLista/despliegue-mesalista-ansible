@@ -15,6 +15,8 @@
     chdir: "{{ mesalista_carpeta_codigo }}/WEB"
   async: 900
   poll: 10
+  # Con --check no se ejecuta: Ansible 2.16 no admite «async» y --check en la misma tarea.
+  when: not ansible_check_mode
   register: web_instalacion
   changed_when: true
   failed_when: false
@@ -22,6 +24,7 @@
 - name: Salida de instalar.sh (últimas líneas)
   ansible.builtin.debug:
     msg: "{{ (web_instalacion.stdout | default('')).splitlines()[-20:] }}"
+  when: not ansible_check_mode
 
 - name: Parar si instalar.sh ha fallado
   ansible.builtin.fail:
