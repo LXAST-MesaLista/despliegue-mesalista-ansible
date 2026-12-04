@@ -35,4 +35,5 @@
 - name: Parar si «mesalista estado» ha encontrado algo que revisar (✘)
   ansible.builtin.fail:
     msg: "mesalista estado ha encontrado cosas que revisar: mira las líneas con ✘ de la tarea anterior."
-  when: estado.rc | default(1) != 0
+  # Con --check solo se muestra: en una máquina nueva todavía no hay nada instalado.
+  when: not ansible_check_mode and estado.rc | default(1) != 0
