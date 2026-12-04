@@ -180,7 +180,7 @@ No sirve `google-services.json`: ese archivo es de la app Android.
 
 ```bash
 # 1. Ansible llega a la máquina (aquí, a sí misma) y puede usar sudo
-ansible -i inventario-local.yml mesalista -m ping -b
+ansible -i inventario-local.yml mesalista -m ping -b --ask-vault-pass
 ```
 
 Respuesta esperada:
