@@ -7,7 +7,7 @@ importante tiene su diagrama.
 
 Repositorios: [LXAST-MesaLista/Servidor](https://github.com/LXAST-MesaLista/Servidor) (API y
 base de datos), [LXAST-MesaLista/WEB](https://github.com/LXAST-MesaLista/WEB) (web y panel),
-[LXAST-MesaLista/APP](https://github.com/LXAST-MesaLista/APP) (app Android) y
+[LXAST-MesaLista/App-Android-Antonio](https://github.com/LXAST-MesaLista/App-Android-Antonio) (app Android) y
 [LXAST-MesaLista/despliegue-mesalista-ansible](https://github.com/LXAST-MesaLista/despliegue-mesalista-ansible)
 (despliegue).
 

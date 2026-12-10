@@ -8,7 +8,7 @@ sandbox, **correo** de Azure y **Firebase**).
 |---|---|
 | API REST, base de datos y nginx | [Servidor](https://github.com/LXAST-MesaLista/Servidor) |
 | Web de clientes y panel del restaurante | [WEB](https://github.com/LXAST-MesaLista/WEB) |
-| App Android de los clientes | [APP](https://github.com/LXAST-MesaLista/APP) |
+| App Android de los clientes | [App-Android-Antonio](https://github.com/LXAST-MesaLista/App-Android-Antonio) |
 | Despliegue automático | [despliegue-mesalista-ansible](https://github.com/LXAST-MesaLista/despliegue-mesalista-ansible) |
 
 ```
